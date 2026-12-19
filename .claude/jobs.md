@@ -1,0 +1,4 @@
+- [x] A18-1 gerçek sonuç ve taze toplam — ajan
+- [x] A18-2 yer açma planı ve önerilen temizlik seçimi — ajan
+- [x] A18-3 içindekilerden seç ve sil — ajan
+- [x] Birleştir, test, bin yayımla, sürüm 0.9.0

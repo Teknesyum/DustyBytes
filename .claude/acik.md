@@ -1,21 +1,11 @@
-- [ ] Kod imzası — 2026-09-25 13:45 — sertifika satın alma kararı sahibin
 - [ ] A8 İngilizce arayüz — 2026-09-25 14:05 — ertelendi: önce Türkçe tam yetkin olacak, sonra sahip başlatır
-- [x] uc çalıştır: UI 0.18.0 → 0.20.0 (`node "C:\Users\Administrator\.claude\plugins\cache\teknesyum\teknesyum-ui\0.20.0\scripts\uc.js"` çıktısını izle, bitince `--bitti`) — 2026-09-27 06:47 — yapıldı: 0.20.0 kaydedildi, docs/ui-denetim/2026-09-27d.md
-- [ ] Kurucunun kullanıcıda çalışması — 2026-09-27 06:55 — depo özel, GitHub 404 döner; depoyu açmak sahibin kararı
-- [x] ajan: Map offers, delete and quarantine flow — 2026-09-27 06:56 — aktarıldı: docs/danisma/buyuk-icerik-arastirmasi.md
-- [x] ajan: Research heavy content locations — 2026-09-27 06:56 — aktarıldı: docs/danisma/buyuk-icerik-arastirmasi.md
-- [x] ajan: Research AI/LLM tool storage footprints — 2026-09-27 06:57 — aktarıldı: docs/danisma/buyuk-icerik-arastirmasi.md
-- [x] ajan: Research game launcher storage footprints — 2026-09-27 06:57 — aktarıldı: docs/danisma/buyuk-icerik-arastirmasi.md
-- [x] ajan: Research virtualization/emulation storage footprints — 2026-09-27 06:57 — aktarıldı: docs/danisma/buyuk-icerik-arastirmasi.md
-- [x] ajan: Research dev tool cache storage footprints — 2026-09-27 06:58 — aktarıldı: docs/danisma/buyuk-icerik-arastirmasi.md
-- [x] ajan: Research media/creative app storage footprints — 2026-09-27 06:58 — aktarıldı: docs/danisma/buyuk-icerik-arastirmasi.md
-- [x] ajan: Research Windows system junk storage footprints — 2026-09-27 06:58 — aktarıldı: docs/danisma/buyuk-icerik-arastirmasi.md
-- [x] ajan: Survey disk-cleanup market leaders — 2026-09-27 06:58 — aktarıldı: docs/danisma/buyuk-icerik-arastirmasi.md
-- [x] Piyasa ve büyük içerik araştırması (rakipler, bilinen ağır içerik yerleri) — 2026-09-27 07:01 — yapıldı: docs/ui-denetim/2026-09-27d.md
-- [x] Büyük içerik tanıyıcıları: "LM Studio · 40 GB dil modeli" gibi anlamlı, büyük bulgular; küçük önbellekler öne çıkmaz — 2026-09-27 07:01 — yapıldı: docs/ui-denetim/2026-09-27d.md
-- [x] Her bulguya sade dille "silinirse ne olur" — 2026-09-27 07:01 — yapıldı: docs/ui-denetim/2026-09-27d.md
-- [x] Tek tık karantina: onay yok — 2026-09-27 07:01 — yapıldı: docs/ui-denetim/2026-09-27d.md
-- [x] Karantina 7 gün sonra kendiliğinden silinir — 2026-09-27 07:01 — yapıldı: docs/ui-denetim/2026-09-27d.md
-- [x] Karantinayı anında boşalt: onay yok — 2026-09-27 07:01 — yapıldı: docs/ui-denetim/2026-09-27d.md
-- [x] uc çalıştır (UI 0.18.0 → 0.20.0) — 2026-09-27 07:01 — yapıldı: 0.20.0 kaydedildi, docs/ui-denetim/2026-09-27d.md
-- [x] ajan: Ekran çekimlerini bağımsız incele — 2026-09-27 07:29 — aktarıldı: docs/ui-denetim/2026-09-27d/inceleme.md
+- [ ] Kaldırma ölçümü — 2026-10-02 21:02 — bu makinede sanal makine yok, Windows Sandbox açmak sistem ayarı; sahibin "sandbox açık" yanıtını bekliyor
+- [x] ajan: 70 GB düşmüyor kök neden — 2026-10-03 00:55 — sonucu aktarılacak
+- [ ] A18-1 gerçek sonuç ve taze toplam — 2026-10-03 01:05 — ajan
+- [ ] A18-2 yer açma planı ve önerilen temizlik seçimi — 2026-10-03 01:05 — ajan
+- [ ] A18-3 içindekilerden seç ve sil — 2026-10-03 01:05 — ajan
+- [ ] Birleştir, test, bin yayımla, sürüm 0.9.0 — 2026-10-03 01:05 — üç ajan bitince
+- [ ] ajan: A18-1 gerçek sonuç — 2026-10-03 01:05 — sonucu aktarılacak
+- [ ] ajan: A18-2 yer açma planı — 2026-10-03 01:06 — sonucu aktarılacak
+- [ ] ajan: A18-3 içindekilerden sil — 2026-10-03 01:06 — sonucu aktarılacak
+- [ ] UI güncellemesi: 0.34.0 → 0.37.0 (oturum başında kendiliğinden uygulanır: `node "C:\Users\Administrator\.claude\plugins\cache\teknesyum\teknesyum-ui\0.37.0\scripts\uc.js" guncelle`) — 2026-10-12 02:32 — teknesyum-ui
